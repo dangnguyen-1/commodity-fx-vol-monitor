@@ -4,7 +4,12 @@ Tracks how commodity price moves relate to the currencies of the countries
 that trade them. A copper move should matter to the Chilean peso, an oil
 move to the Norwegian krone, and the opposite way round for an importer.
 
-Live at **https://commodity-fx-vol-monitor.duckdns.org**
+**Archived December 2026.** The dashboard ran at
+`commodity-fx-vol-monitor.duckdns.org` until 14 December 2026 and is now
+permanently offline. Everything below describes the system as it ran, and
+still runs from a database restore. `PROJECT_REFERENCE.md` is the full
+write-up, including the intraday trading strategy this grew out of and the
+measurements behind retiring it.
 
 18 commodities against 20 currencies in 78 pairs, with daily price history
 from January 2010. Pairs come from measured net exports in UN Comtrade
